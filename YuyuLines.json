@@ -2,7 +2,7 @@
   "Author": "powy",
   "Name": "yuyu-lines",
   "InternalName": "YuyuLines",
-  "Description": "Draws configurable range circles around your character, plus optional pixels under your target and nearby enemies. Profiles can switch automatically with your job.",
+  "Description": "Draws configurable range circles around your character, plus optional pixels under your target and nearby enemies, so you can see which ones are inside your circles. Profiles can switch automatically with your job.",
   "Punchline": "Range circles and enemy pixels on the ground.",
   "RepoUrl": "https://github.com/powy/yuyu-lines",
   "Tags": ["range", "circles", "overlay", "combat"],

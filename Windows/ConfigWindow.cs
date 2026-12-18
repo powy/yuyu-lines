@@ -151,7 +151,7 @@ internal sealed class ConfigWindow : Window
     {
         DrawMarker("Target marker", "A pixel under your current hostile target.", Profile.TargetMarker);
         ImGui.Separator();
-        DrawMarker("Enemy pixels", "A pixel under every other hostile enemy.", Profile.EnemyList);
+        DrawMarker("Enemy pixels", "A pixel under every other hostile enemy. Use them to see which enemies are inside your range circles.", Profile.EnemyList);
     }
 
     private void DrawMarker(string title, string description, PixelMarkerConfig marker)

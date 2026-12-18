@@ -6,7 +6,7 @@ A [Dalamud](https://github.com/goatcorp/Dalamud) plugin for Final Fantasy XIV th
 
 - **Five range circles** around your character. Each one has its own on/off switch, radius (0.5 to 30 yalms), colour and line thickness.
 - **Target marker**: a pixel under your current hostile target.
-- **Enemy pixels**: a pixel under every other hostile enemy nearby.
+- **Enemy pixels**: a pixel under every other hostile enemy nearby. Use them to see which enemies are inside your range circles.
 - **Profiles**: keep several setups, for example one for melee and one for ranged jobs.
 - **Automatic switching by job**: bind jobs to a profile, and it loads when you change job. Jobs not bound to a profile use the default profile.
 
