@@ -61,14 +61,14 @@ internal sealed class OverlayWindow : Window
         var target = Services.Targets.Target;
 
         if (profile.TargetMarker.Enabled && IsHostile(target))
-            DrawDot(drawList, target, profile.TargetMarker);
+            DrawPixel(drawList, target, profile.TargetMarker);
 
         if (profile.EnemyList.Enabled)
         {
             foreach (var enemy in Services.Objects.Where(IsHostile))
             {
                 if (enemy.GameObjectId != target?.GameObjectId)
-                    DrawDot(drawList, enemy, profile.EnemyList);
+                    DrawPixel(drawList, enemy, profile.EnemyList);
             }
         }
     }
@@ -76,7 +76,7 @@ internal sealed class OverlayWindow : Window
     private static bool IsHostile(IGameObject obj) =>
         obj is IBattleNpc npc && npc.StatusFlags.HasFlag(StatusFlags.Hostile);
 
-    private static void DrawDot(PctDrawList drawList, IGameObject obj, DotMarkerConfig marker) =>
+    private static void DrawPixel(PctDrawList drawList, IGameObject obj, PixelMarkerConfig marker) =>
         drawList.AddDot(obj.Position, marker.Size, ToU32(marker.Color));
 
     private static uint ToU32(Vector4 color) => ImGui.ColorConvertFloat4ToU32(color);

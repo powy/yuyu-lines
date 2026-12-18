@@ -5,8 +5,8 @@ A [Dalamud](https://github.com/goatcorp/Dalamud) plugin for Final Fantasy XIV th
 ## Features
 
 - **Five range circles** around your character. Each one has its own on/off switch, radius (0.5 to 30 yalms), colour and line thickness.
-- **Target marker**: a dot under your current hostile target.
-- **Enemy dots**: a dot under every other hostile enemy nearby.
+- **Target marker**: a pixel under your current hostile target.
+- **Enemy pixels**: a pixel under every other hostile enemy nearby.
 - **Profiles**: keep several setups, for example one for melee and one for ranged jobs.
 - **Automatic switching by job**: bind jobs to a profile, and it loads when you change job. Jobs not bound to a profile use the default profile.
 
@@ -48,8 +48,8 @@ Settings are saved in `%APPDATA%\XIVLauncher\pluginConfigs\YuyuLines.json`.
 ```
 Plugin.cs                  Entry point: commands, job-based profile switching
 Services.cs                Dalamud services
-Configuration/             Saved settings: Config, Profile, CircleConfig, DotMarkerConfig
-Drawing/OverlayWindow.cs   Draws circles and dots in the game world with Pictomancy
+Configuration/             Saved settings: Config, Profile, CircleConfig, PixelMarkerConfig
+Drawing/OverlayWindow.cs   Draws circles and pixels in the game world with Pictomancy
 Windows/ConfigWindow.cs    Settings window
 ```
 

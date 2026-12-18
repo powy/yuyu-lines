@@ -149,12 +149,12 @@ internal sealed class ConfigWindow : Window
 
     private void DrawMarkersTab()
     {
-        DrawMarker("Target marker", "A dot under your current hostile target.", Profile.TargetMarker);
+        DrawMarker("Target marker", "A pixel under your current hostile target.", Profile.TargetMarker);
         ImGui.Separator();
-        DrawMarker("Enemy dots", "A dot under every other hostile enemy.", Profile.EnemyList);
+        DrawMarker("Enemy pixels", "A pixel under every other hostile enemy.", Profile.EnemyList);
     }
 
-    private void DrawMarker(string title, string description, DotMarkerConfig marker)
+    private void DrawMarker(string title, string description, PixelMarkerConfig marker)
     {
         using var id = ImRaii.PushId(title);
 
