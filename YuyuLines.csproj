@@ -1,0 +1,16 @@
+<Project Sdk="Dalamud.NET.Sdk/14.0.0">
+
+  <PropertyGroup>
+    <Version>1.0.0.0</Version>
+    <Authors>powy</Authors>
+    <PackageProjectUrl>https://github.com/powy/yuyu-lines</PackageProjectUrl>
+    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Pictomancy" Version="0.0.5" />
+  </ItemGroup>
+
+</Project>
