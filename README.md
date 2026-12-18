@@ -55,7 +55,7 @@ Windows/ConfigWindow.cs    Settings window
 
 ## Acknowledgements
 
-- **[Avarice](https://github.com/PunishXIV/Avarice)** by Puni.sh gave me the idea, and showed how to draw rings in the game world with Pictomancy. The overlay window setup in `Drawing/OverlayWindow.cs` is adapted from Avarice (BSD 3-Clause).
+- **[Avarice](https://github.com/PunishXIV/Avarice)** by Puni.sh: the overlay window setup and Pictomancy drawing in `Drawing/OverlayWindow.cs` are adapted from Avarice (BSD 3-Clause).
 - **[Pictomancy](https://github.com/sourpuh/ffxiv_pictomancy)** by sourpuh does the in-world drawing.
 - **[Dalamud](https://github.com/goatcorp/Dalamud)** by goatcorp is the plugin framework.
 

@@ -6,9 +6,9 @@ It includes or depends on the following third-party work.
 ## Avarice
 
 - Project: https://github.com/PunishXIV/Avarice
-- Used for: the idea of drawing range rings with Pictomancy, and the full-screen,
-  click-through overlay window setup in `Drawing/OverlayWindow.cs`, which is
-  adapted from Avarice's `Canvas` and `PictomancyRenderer`.
+- Used for: the full-screen, click-through overlay window setup and the
+  Pictomancy drawing calls in `Drawing/OverlayWindow.cs`, adapted from
+  Avarice's `Canvas` and `PictomancyRenderer`.
 - License: BSD 3-Clause, reproduced below.
 
 Avarice's authors do not endorse or promote yuyu-lines.
